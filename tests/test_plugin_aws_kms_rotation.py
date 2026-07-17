@@ -1,5 +1,5 @@
 import pytest
-from ward_gatekeeper_engine.plugins.aws_kms_rotation import AwsKmsRotationPlugin
+from defend_policy_shield.plugins.aws_kms_rotation import AwsKmsRotationPlugin
 
 def test_aws_kms_rotation_compliance():
     plugin = AwsKmsRotationPlugin()

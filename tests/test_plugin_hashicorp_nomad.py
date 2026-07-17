@@ -1,6 +1,6 @@
 # Unit Tests for HashiCorp Nomad Job policy validation plugin
 import pytest
-from ward_gatekeeper_engine.plugins.hashicorp_nomad import NomadJobPolicyPlugin
+from defend_policy_shield.plugins.hashicorp_nomad import NomadJobPolicyPlugin
 
 def test_nomad_job_properties():
     plugin = NomadJobPolicyPlugin()

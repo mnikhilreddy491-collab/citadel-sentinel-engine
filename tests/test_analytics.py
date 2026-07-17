@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for ComplianceAnalytics scoring engine
 import pytest
-from ward_gatekeeper_engine.core.analytics import ComplianceAnalytics
+from defend_policy_shield.core.analytics import ComplianceAnalytics
 
 def test_compute_policy_density():
     analytics = ComplianceAnalytics()

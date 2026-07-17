@@ -1,6 +1,6 @@
 # Unit Tests for Datadog Alerts policy validation plugin
 import pytest
-from ward_gatekeeper_engine.plugins.datadog_alerts import DatadogAlertsPolicyPlugin
+from defend_policy_shield.plugins.datadog_alerts import DatadogAlertsPolicyPlugin
 
 def test_datadog_alerts_properties():
     plugin = DatadogAlertsPolicyPlugin()

@@ -1,5 +1,5 @@
 import pytest
-from ward_gatekeeper_engine.plugins.github_actions_runners import GithubActionsRunnersPlugin
+from defend_policy_shield.plugins.github_actions_runners import GithubActionsRunnersPlugin
 
 def test_github_runners_compliance():
     plugin = GithubActionsRunnersPlugin()

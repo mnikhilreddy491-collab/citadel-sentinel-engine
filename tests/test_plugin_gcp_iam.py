@@ -1,6 +1,6 @@
 # Unit Tests for GCP IAM policy validation plugin
 import pytest
-from ward_gatekeeper_engine.plugins.gcp_iam import GcpIamPolicyPlugin
+from defend_policy_shield.plugins.gcp_iam import GcpIamPolicyPlugin
 
 def test_gcp_iam_plugin_properties():
     plugin = GcpIamPolicyPlugin()

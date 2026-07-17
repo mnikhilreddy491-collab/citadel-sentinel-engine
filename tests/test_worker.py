@@ -1,7 +1,7 @@
 # Comprehensive Unit Tests for PolicyWorker simulations
 import pytest
-from ward_gatekeeper_engine.core.reconciler import PolicyReconciler
-from ward_gatekeeper_engine.core.worker import PolicyWorker
+from defend_policy_shield.core.reconciler import PolicyReconciler
+from defend_policy_shield.core.worker import PolicyWorker
 
 def test_worker_initialization(mock_policies_dir):
     reconciler = PolicyReconciler(mock_policies_dir)

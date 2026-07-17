@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for PostgreSQL Database Security plugin
 import pytest
-from ward_gatekeeper_engine.plugins.postgres_db import PostgresDbPolicyPlugin
+from defend_policy_shield.plugins.postgres_db import PostgresDbPolicyPlugin
 
 def test_postgres_db_properties():
     plugin = PostgresDbPolicyPlugin()

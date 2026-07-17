@@ -1,8 +1,8 @@
 # Static Enterprise Policy Configurations Dataset for Performance and Validation Tests
 import json
 import pytest
-from ward_gatekeeper_engine.core.reconciler import PolicyReconciler
-from ward_gatekeeper_engine.cli import PLUGINS_MAP
+from defend_policy_shield.core.reconciler import PolicyReconciler
+from defend_policy_shield.cli import PLUGINS_MAP
 
 ACCOUNTING_PORTAL_POLICY = {
     "inherits": ["base_security"] if 0 > 0 else [],

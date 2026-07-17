@@ -1,7 +1,7 @@
 # Comprehensive Unit Tests for lexically scoped variable template engine
 import pytest
-from ward_gatekeeper_engine.core.template import Scope, parse_template, render_nodes
-from ward_gatekeeper_engine.core.exceptions import PolicyError, ResolutionError
+from defend_policy_shield.core.template import Scope, parse_template, render_nodes
+from defend_policy_shield.core.exceptions import PolicyError, ResolutionError
 
 def test_parse_template_plain_text():
     nodes = parse_template("plain text value")
@@ -234,7 +234,7 @@ def test_template_extra_pipe_chain_length():
     # upper = "SEVM"
     assert render_nodes(nodes, scope, lambda k: "", {"val": "hello"}) == "SEVM"
 
-from ward_gatekeeper_engine.core.template import Scope, parse_template, render_nodes
+from defend_policy_shield.core.template import Scope, parse_template, render_nodes
 
 def test_template_loop_parent_nested_indexing():
     tpl = (

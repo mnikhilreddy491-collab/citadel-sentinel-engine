@@ -1,9 +1,9 @@
 # Comprehensive Unit Tests for C3 inheritance linearizer
 import json
 import pytest
-from ward_gatekeeper_engine.core.exceptions import CycleError
-from ward_gatekeeper_engine.core.linearizer import get_mro, check_policy_cycles
-from ward_gatekeeper_engine.core.reconciler import PolicyReconciler
+from defend_policy_shield.core.exceptions import CycleError
+from defend_policy_shield.core.linearizer import get_mro, check_policy_cycles
+from defend_policy_shield.core.reconciler import PolicyReconciler
 
 def test_mro_linearization_simple(mock_policies_dir):
     reconciler = PolicyReconciler(mock_policies_dir)
@@ -260,7 +260,7 @@ def test_linearizer_extra_redundant_declarations():
     assert mro == ["A", "B", "C"]
 
 import json
-from ward_gatekeeper_engine.core.reconciler import PolicyReconciler
+from defend_policy_shield.core.reconciler import PolicyReconciler
 
 def test_linearizer_custom_tie_breaker(tmp_path):
     # A inherits B and C. B inherits D. C inherits E.

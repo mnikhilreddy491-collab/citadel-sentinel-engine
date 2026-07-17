@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for SecureVault cryptographic cache and master key rotations
 import pytest
-from ward_gatekeeper_engine.core.vault import SecureVault
+from defend_policy_shield.core.vault import SecureVault
 
 def test_vault_initialization():
     vault = SecureVault()
