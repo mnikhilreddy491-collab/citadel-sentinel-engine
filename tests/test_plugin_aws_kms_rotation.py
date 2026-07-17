@@ -1,5 +1,5 @@
 import pytest
-from apex_guardrail_engine.plugins.aws_kms_rotation import AwsKmsRotationPlugin
+from bastion_shield_engine.plugins.aws_kms_rotation import AwsKmsRotationPlugin
 
 def test_aws_kms_rotation_compliance():
     plugin = AwsKmsRotationPlugin()

@@ -1,7 +1,7 @@
 # Comprehensive Unit Tests for Policy compiler
 import pytest
-from apex_guardrail_engine.core.exceptions import PolicyError
-from apex_guardrail_engine.core.compiler import PolicyCompiler
+from bastion_shield_engine.core.exceptions import PolicyError
+from bastion_shield_engine.core.compiler import PolicyCompiler
 
 def test_validate_syntax_valid():
     compiler = PolicyCompiler()

@@ -1,5 +1,5 @@
 import pytest
-from apex_guardrail_engine.plugins.snowflake_policies import SnowflakePoliciesPlugin
+from bastion_shield_engine.plugins.snowflake_policies import SnowflakePoliciesPlugin
 
 def test_snowflake_policies_compliance():
     plugin = SnowflakePoliciesPlugin()

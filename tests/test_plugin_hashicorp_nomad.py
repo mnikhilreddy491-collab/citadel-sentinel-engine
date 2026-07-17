@@ -1,6 +1,6 @@
 # Unit Tests for HashiCorp Nomad Job policy validation plugin
 import pytest
-from apex_guardrail_engine.plugins.hashicorp_nomad import NomadJobPolicyPlugin
+from bastion_shield_engine.plugins.hashicorp_nomad import NomadJobPolicyPlugin
 
 def test_nomad_job_properties():
     plugin = NomadJobPolicyPlugin()

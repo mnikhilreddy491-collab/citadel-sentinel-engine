@@ -1,6 +1,6 @@
 # Unit Tests for Cloudflare WAF policy validation plugin
 import pytest
-from apex_guardrail_engine.plugins.cloudflare_waf import CloudflareWafPolicyPlugin
+from bastion_shield_engine.plugins.cloudflare_waf import CloudflareWafPolicyPlugin
 
 def test_cloudflare_waf_properties():
     plugin = CloudflareWafPolicyPlugin()

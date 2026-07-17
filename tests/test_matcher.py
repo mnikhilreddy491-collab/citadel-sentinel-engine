@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for Policy resource segment matcher
 import pytest
-from apex_guardrail_engine.core.matcher import (
+from bastion_shield_engine.core.matcher import (
     split_pattern_by_dot, get_segment_info, match_pattern, compute_specificity
 )
 

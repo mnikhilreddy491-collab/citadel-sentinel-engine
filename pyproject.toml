@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "apex-guardrail-engine"
+name = "bastion-shield-engine"
 version = "1.0.0"
-description = "Apex Security Posture Management and Configuration Auditing Engine"
+description = "Bastion Security Posture Management and Configuration Auditing Engine"
 readme = "README.md"
 authors = [{ name = "M Nikhil Reddy", email = "mnikhilreddy491-collab@users.noreply.github.com" }]
 classifiers = [
@@ -24,7 +24,7 @@ dev = [
 ]
 
 [project.scripts]
-apex = "apex_guardrail_engine.cli:main"
+bshield = "bastion_shield_engine.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,6 +1,6 @@
-# Apex Security Posture Management & Compliance Engine
+# Bastion Shield Engine & Compliance Engine
 
-Apex Guardrail Engine is an enterprise-grade hierarchical policy reconciliation and configuration auditing graph engine. It allows platform engineers and security teams to construct inheritance-based access controls, unseal configuration secrets, compile and validate policy declarations, and perform comprehensive compliance scans.
+Bastion Shield Engine is an enterprise-grade hierarchical policy reconciliation and configuration auditing graph engine. It allows platform engineers and security teams to construct inheritance-based access controls, unseal configuration secrets, compile and validate policy declarations, and perform comprehensive compliance scans.
 
 ## Features
 - **Hierarchical Policy Reconciliation**: Linearizes multi-inheritance chains using an extended C3 MRO (Method Resolution Order) compiler with customizable tie-breakers (policy weights and lexicographical fallbacks).
@@ -25,8 +25,8 @@ pytest --cov=src
 ## CLI Reference
 ```bash
 # Evaluate access rules
-apex check-access --dir examples/ --policy production_app --resource database.write
+bshield check-access --dir examples/ --policy production_app --resource database.write
 
 # Run security posture audits on config JSONs
-apex audit --plugin aws_iam --file aws_iam_policy.json
+bshield audit --plugin aws_iam --file aws_iam_policy.json
 ```

@@ -1,5 +1,5 @@
 import pytest
-from apex_guardrail_engine.plugins.github_actions_runners import GithubActionsRunnersPlugin
+from bastion_shield_engine.plugins.github_actions_runners import GithubActionsRunnersPlugin
 
 def test_github_runners_compliance():
     plugin = GithubActionsRunnersPlugin()

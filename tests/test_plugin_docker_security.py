@@ -1,6 +1,6 @@
 # Unit Tests for Docker Security compliance plugin
 import pytest
-from apex_guardrail_engine.plugins.docker_security import DockerSecurityPolicyPlugin
+from bastion_shield_engine.plugins.docker_security import DockerSecurityPolicyPlugin
 
 def test_docker_security_properties():
     plugin = DockerSecurityPolicyPlugin()

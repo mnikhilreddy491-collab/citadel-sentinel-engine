@@ -1,7 +1,7 @@
 # Comprehensive Unit Tests for PolicyWorker simulations
 import pytest
-from apex_guardrail_engine.core.reconciler import PolicyReconciler
-from apex_guardrail_engine.core.worker import PolicyWorker
+from bastion_shield_engine.core.reconciler import PolicyReconciler
+from bastion_shield_engine.core.worker import PolicyWorker
 
 def test_worker_initialization(mock_policies_dir):
     reconciler = PolicyReconciler(mock_policies_dir)

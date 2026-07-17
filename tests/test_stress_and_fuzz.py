@@ -5,13 +5,13 @@ import threading
 import json
 import os
 import pytest
-from apex_guardrail_engine.core.exceptions import PolicyError, CycleError, ResolutionError
-from apex_guardrail_engine.core.reconciler import PolicyReconciler
-from apex_guardrail_engine.core.matcher import (
+from bastion_shield_engine.core.exceptions import PolicyError, CycleError, ResolutionError
+from bastion_shield_engine.core.reconciler import PolicyReconciler
+from bastion_shield_engine.core.matcher import (
     split_pattern_by_dot, get_segment_info, match_pattern, compute_specificity
 )
-from apex_guardrail_engine.core.template import Scope, parse_template, render_nodes
-from apex_guardrail_engine.core.linearizer import get_mro
+from bastion_shield_engine.core.template import Scope, parse_template, render_nodes
+from bastion_shield_engine.core.linearizer import get_mro
 
 def random_string(length=8):
     """Helper to generate random alpha-numeric strings."""
