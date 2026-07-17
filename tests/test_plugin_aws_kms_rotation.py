@@ -1,5 +1,5 @@
 import pytest
-from bastion_sentinel_engine.plugins.aws_kms_rotation import AwsKmsRotationPlugin
+from fortress_sentinel_engine.plugins.aws_kms_rotation import AwsKmsRotationPlugin
 
 def test_aws_kms_rotation_compliance():
     plugin = AwsKmsRotationPlugin()

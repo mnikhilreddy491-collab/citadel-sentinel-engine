@@ -1,5 +1,5 @@
 import pytest
-from bastion_sentinel_engine.plugins.snowflake_policies import SnowflakePoliciesPlugin
+from fortress_sentinel_engine.plugins.snowflake_policies import SnowflakePoliciesPlugin
 
 def test_snowflake_policies_compliance():
     plugin = SnowflakePoliciesPlugin()

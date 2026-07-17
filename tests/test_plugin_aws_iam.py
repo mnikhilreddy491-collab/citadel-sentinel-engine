@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for AWS IAM policy validation plugin
 import pytest
-from bastion_sentinel_engine.plugins.aws_iam import AwsIamPolicyPlugin
+from fortress_sentinel_engine.plugins.aws_iam import AwsIamPolicyPlugin
 
 def test_aws_iam_plugin_properties():
     plugin = AwsIamPolicyPlugin()

@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "bastion-sentinel-engine"
+name = "fortress-sentinel-engine"
 version = "1.0.0"
-description = "Bastion Sentinel Security Posture Management and Configuration Auditing Engine"
+description = "Fortress Sentinel Security Posture Management and Configuration Auditing Engine"
 readme = "README.md"
 authors = [{ name = "M Nikhil Reddy", email = "mnikhilreddy491-collab@users.noreply.github.com" }]
 classifiers = [
@@ -24,7 +24,7 @@ dev = [
 ]
 
 [project.scripts]
-bsentinel = "bastion_sentinel_engine.cli:main"
+fsentinel = "fortress_sentinel_engine.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

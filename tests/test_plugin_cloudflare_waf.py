@@ -1,6 +1,6 @@
 # Unit Tests for Cloudflare WAF policy validation plugin
 import pytest
-from bastion_sentinel_engine.plugins.cloudflare_waf import CloudflareWafPolicyPlugin
+from fortress_sentinel_engine.plugins.cloudflare_waf import CloudflareWafPolicyPlugin
 
 def test_cloudflare_waf_properties():
     plugin = CloudflareWafPolicyPlugin()

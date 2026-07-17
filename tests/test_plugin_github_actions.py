@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for GitHub Actions workflow security plugin
 import pytest
-from bastion_sentinel_engine.plugins.github_actions import GithubActionsPolicyPlugin
+from fortress_sentinel_engine.plugins.github_actions import GithubActionsPolicyPlugin
 
 def test_github_actions_properties():
     plugin = GithubActionsPolicyPlugin()

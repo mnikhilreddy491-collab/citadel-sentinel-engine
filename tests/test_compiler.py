@@ -1,7 +1,7 @@
 # Comprehensive Unit Tests for Policy compiler
 import pytest
-from bastion_sentinel_engine.core.exceptions import PolicyError
-from bastion_sentinel_engine.core.compiler import PolicyCompiler
+from fortress_sentinel_engine.core.exceptions import PolicyError
+from fortress_sentinel_engine.core.compiler import PolicyCompiler
 
 def test_validate_syntax_valid():
     compiler = PolicyCompiler()

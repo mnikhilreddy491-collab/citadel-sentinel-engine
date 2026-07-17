@@ -1,5 +1,5 @@
 import pytest
-from bastion_sentinel_engine.plugins.github_actions_runners import GithubActionsRunnersPlugin
+from fortress_sentinel_engine.plugins.github_actions_runners import GithubActionsRunnersPlugin
 
 def test_github_runners_compliance():
     plugin = GithubActionsRunnersPlugin()

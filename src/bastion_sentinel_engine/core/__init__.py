@@ -1,1 +1,0 @@
-# Bastion Sentinel Core modules

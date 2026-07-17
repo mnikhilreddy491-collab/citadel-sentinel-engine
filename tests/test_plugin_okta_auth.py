@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for Okta Auth configuration plugin
 import pytest
-from bastion_sentinel_engine.plugins.okta_auth import OktaAuthPolicyPlugin
+from fortress_sentinel_engine.plugins.okta_auth import OktaAuthPolicyPlugin
 
 def test_okta_auth_properties():
     plugin = OktaAuthPolicyPlugin()

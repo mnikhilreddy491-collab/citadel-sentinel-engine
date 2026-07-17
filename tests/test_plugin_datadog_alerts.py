@@ -1,6 +1,6 @@
 # Unit Tests for Datadog Alerts policy validation plugin
 import pytest
-from bastion_sentinel_engine.plugins.datadog_alerts import DatadogAlertsPolicyPlugin
+from fortress_sentinel_engine.plugins.datadog_alerts import DatadogAlertsPolicyPlugin
 
 def test_datadog_alerts_properties():
     plugin = DatadogAlertsPolicyPlugin()
