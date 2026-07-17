@@ -1,6 +1,6 @@
-# Defend Policy Shield & Compliance Engine
+# Bastion Sentinel Engine & Compliance Engine
 
-Defend Policy Shield is an enterprise-grade hierarchical policy reconciliation and configuration auditing graph engine. It allows platform engineers and security teams to construct inheritance-based access controls, unseal configuration secrets, compile and validate policy declarations, and perform comprehensive compliance scans.
+Bastion Sentinel Engine is an enterprise-grade hierarchical policy reconciliation and configuration auditing graph engine. It allows platform engineers and security teams to construct inheritance-based access controls, unseal configuration secrets, compile and validate policy declarations, and perform comprehensive compliance scans.
 
 ## Features
 - **Hierarchical Policy Reconciliation**: Linearizes multi-inheritance chains using an extended C3 MRO (Method Resolution Order) compiler with customizable tie-breakers (policy weights and lexicographical fallbacks).
@@ -25,8 +25,8 @@ pytest --cov=src
 ## CLI Reference
 ```bash
 # Evaluate access rules
-defend check-access --dir examples/ --policy production_app --resource database.write
+bsentinel check-access --dir examples/ --policy production_app --resource database.write
 
 # Run security posture audits on config JSONs
-defend audit --plugin aws_iam --file aws_iam_policy.json
+bsentinel audit --plugin aws_iam --file aws_iam_policy.json
 ```

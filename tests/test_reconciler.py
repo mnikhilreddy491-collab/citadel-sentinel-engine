@@ -1,8 +1,8 @@
 # Comprehensive Unit Tests for reconciler core engine
 import json
 import pytest
-from defend_policy_shield.core.exceptions import ResolutionError, SecretCycleError, DepthError, PolicyError
-from defend_policy_shield.core.reconciler import PolicyReconciler
+from bastion_sentinel_engine.core.exceptions import ResolutionError, SecretCycleError, DepthError, PolicyError
+from bastion_sentinel_engine.core.reconciler import PolicyReconciler
 
 def test_load_policy_not_found(mock_policies_dir):
     reconciler = PolicyReconciler(mock_policies_dir)

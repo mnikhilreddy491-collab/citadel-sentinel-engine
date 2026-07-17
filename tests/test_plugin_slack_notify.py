@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for Slack webhook configuration plugin
 import pytest
-from defend_policy_shield.plugins.slack_notify import SlackNotifyPolicyPlugin
+from bastion_sentinel_engine.plugins.slack_notify import SlackNotifyPolicyPlugin
 
 def test_slack_notify_properties():
     plugin = SlackNotifyPolicyPlugin()

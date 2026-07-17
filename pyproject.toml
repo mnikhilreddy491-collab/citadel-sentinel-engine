@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "defend-policy-shield"
+name = "bastion-sentinel-engine"
 version = "1.0.0"
-description = "Defend Security Posture Management and Configuration Auditing Engine"
+description = "Bastion Sentinel Security Posture Management and Configuration Auditing Engine"
 readme = "README.md"
 authors = [{ name = "M Nikhil Reddy", email = "mnikhilreddy491-collab@users.noreply.github.com" }]
 classifiers = [
@@ -24,7 +24,7 @@ dev = [
 ]
 
 [project.scripts]
-defend = "defend_policy_shield.cli:main"
+bsentinel = "bastion_sentinel_engine.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

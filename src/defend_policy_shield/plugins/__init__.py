@@ -1,1 +1,0 @@
-# Defend compliance plugins package

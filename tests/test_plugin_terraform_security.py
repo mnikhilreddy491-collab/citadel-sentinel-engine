@@ -1,5 +1,5 @@
 import pytest
-from defend_policy_shield.plugins.terraform_security import TerraformSecurityPlugin
+from bastion_sentinel_engine.plugins.terraform_security import TerraformSecurityPlugin
 
 def test_terraform_security_compliance():
     plugin = TerraformSecurityPlugin()

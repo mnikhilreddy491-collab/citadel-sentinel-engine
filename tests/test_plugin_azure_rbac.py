@@ -1,6 +1,6 @@
 # Unit Tests for Azure RBAC policy validation plugin
 import pytest
-from defend_policy_shield.plugins.azure_rbac import AzureRbacPolicyPlugin
+from bastion_sentinel_engine.plugins.azure_rbac import AzureRbacPolicyPlugin
 
 def test_azure_rbac_properties():
     plugin = AzureRbacPolicyPlugin()

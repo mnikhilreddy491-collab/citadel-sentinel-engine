@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for Policy resource segment matcher
 import pytest
-from defend_policy_shield.core.matcher import (
+from bastion_sentinel_engine.core.matcher import (
     split_pattern_by_dot, get_segment_info, match_pattern, compute_specificity
 )
 

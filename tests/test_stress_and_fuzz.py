@@ -5,13 +5,13 @@ import threading
 import json
 import os
 import pytest
-from defend_policy_shield.core.exceptions import PolicyError, CycleError, ResolutionError
-from defend_policy_shield.core.reconciler import PolicyReconciler
-from defend_policy_shield.core.matcher import (
+from bastion_sentinel_engine.core.exceptions import PolicyError, CycleError, ResolutionError
+from bastion_sentinel_engine.core.reconciler import PolicyReconciler
+from bastion_sentinel_engine.core.matcher import (
     split_pattern_by_dot, get_segment_info, match_pattern, compute_specificity
 )
-from defend_policy_shield.core.template import Scope, parse_template, render_nodes
-from defend_policy_shield.core.linearizer import get_mro
+from bastion_sentinel_engine.core.template import Scope, parse_template, render_nodes
+from bastion_sentinel_engine.core.linearizer import get_mro
 
 def random_string(length=8):
     """Helper to generate random alpha-numeric strings."""

@@ -1,7 +1,7 @@
 # Comprehensive Unit Tests for PolicyWorker simulations
 import pytest
-from defend_policy_shield.core.reconciler import PolicyReconciler
-from defend_policy_shield.core.worker import PolicyWorker
+from bastion_sentinel_engine.core.reconciler import PolicyReconciler
+from bastion_sentinel_engine.core.worker import PolicyWorker
 
 def test_worker_initialization(mock_policies_dir):
     reconciler = PolicyReconciler(mock_policies_dir)

@@ -1,6 +1,6 @@
 # Unit Tests for MySQL Grants policy validation plugin
 import pytest
-from defend_policy_shield.plugins.mysql_grants import MySqlGrantsPolicyPlugin
+from bastion_sentinel_engine.plugins.mysql_grants import MySqlGrantsPolicyPlugin
 
 def test_mysql_grants_properties():
     plugin = MySqlGrantsPolicyPlugin()

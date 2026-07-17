@@ -1,6 +1,6 @@
 # Unit Tests for Jenkins Pipelines policy validation plugin
 import pytest
-from defend_policy_shield.plugins.jenkins_pipelines import JenkinsPipelinesPolicyPlugin
+from bastion_sentinel_engine.plugins.jenkins_pipelines import JenkinsPipelinesPolicyPlugin
 
 def test_jenkins_pipelines_properties():
     plugin = JenkinsPipelinesPolicyPlugin()

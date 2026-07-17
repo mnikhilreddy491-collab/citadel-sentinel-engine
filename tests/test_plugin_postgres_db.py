@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for PostgreSQL Database Security plugin
 import pytest
-from defend_policy_shield.plugins.postgres_db import PostgresDbPolicyPlugin
+from bastion_sentinel_engine.plugins.postgres_db import PostgresDbPolicyPlugin
 
 def test_postgres_db_properties():
     plugin = PostgresDbPolicyPlugin()
