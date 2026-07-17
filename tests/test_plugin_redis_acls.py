@@ -1,6 +1,6 @@
 # Unit Tests for Redis ACLs policy validation plugin
 import pytest
-from fortress_sentinel_engine.plugins.redis_acls import RedisAclsPolicyPlugin
+from citadel_sentinel_engine.plugins.redis_acls import RedisAclsPolicyPlugin
 
 def test_redis_acls_properties():
     plugin = RedisAclsPolicyPlugin()

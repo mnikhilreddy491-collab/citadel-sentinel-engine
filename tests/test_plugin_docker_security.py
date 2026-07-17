@@ -1,6 +1,6 @@
 # Unit Tests for Docker Security compliance plugin
 import pytest
-from fortress_sentinel_engine.plugins.docker_security import DockerSecurityPolicyPlugin
+from citadel_sentinel_engine.plugins.docker_security import DockerSecurityPolicyPlugin
 
 def test_docker_security_properties():
     plugin = DockerSecurityPolicyPlugin()

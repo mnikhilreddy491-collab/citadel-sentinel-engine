@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for NGINX Ingress annotations plugin
 import pytest
-from fortress_sentinel_engine.plugins.nginx_ingress import NginxIngressPolicyPlugin
+from citadel_sentinel_engine.plugins.nginx_ingress import NginxIngressPolicyPlugin
 
 def test_nginx_ingress_properties():
     plugin = NginxIngressPolicyPlugin()

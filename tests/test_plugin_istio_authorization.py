@@ -1,6 +1,6 @@
 # Unit Tests for Istio Authorization policy validation plugin
 import pytest
-from fortress_sentinel_engine.plugins.istio_authorization import IstioAuthorizationPolicyPlugin
+from citadel_sentinel_engine.plugins.istio_authorization import IstioAuthorizationPolicyPlugin
 
 def test_istio_auth_properties():
     plugin = IstioAuthorizationPolicyPlugin()

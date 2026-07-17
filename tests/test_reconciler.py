@@ -1,8 +1,8 @@
 # Comprehensive Unit Tests for reconciler core engine
 import json
 import pytest
-from fortress_sentinel_engine.core.exceptions import ResolutionError, SecretCycleError, DepthError, PolicyError
-from fortress_sentinel_engine.core.reconciler import PolicyReconciler
+from citadel_sentinel_engine.core.exceptions import ResolutionError, SecretCycleError, DepthError, PolicyError
+from citadel_sentinel_engine.core.reconciler import PolicyReconciler
 
 def test_load_policy_not_found(mock_policies_dir):
     reconciler = PolicyReconciler(mock_policies_dir)
