@@ -1,1 +1,0 @@
-# Bastion Shield Core modules

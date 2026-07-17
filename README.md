@@ -1,6 +1,6 @@
-# Bastion Shield Engine & Compliance Engine
+# Ward Gatekeeper Engine & Compliance Engine
 
-Bastion Shield Engine is an enterprise-grade hierarchical policy reconciliation and configuration auditing graph engine. It allows platform engineers and security teams to construct inheritance-based access controls, unseal configuration secrets, compile and validate policy declarations, and perform comprehensive compliance scans.
+Ward Gatekeeper Engine is an enterprise-grade hierarchical policy reconciliation and configuration auditing graph engine. It allows platform engineers and security teams to construct inheritance-based access controls, unseal configuration secrets, compile and validate policy declarations, and perform comprehensive compliance scans.
 
 ## Features
 - **Hierarchical Policy Reconciliation**: Linearizes multi-inheritance chains using an extended C3 MRO (Method Resolution Order) compiler with customizable tie-breakers (policy weights and lexicographical fallbacks).
@@ -25,8 +25,8 @@ pytest --cov=src
 ## CLI Reference
 ```bash
 # Evaluate access rules
-bshield check-access --dir examples/ --policy production_app --resource database.write
+ward check-access --dir examples/ --policy production_app --resource database.write
 
 # Run security posture audits on config JSONs
-bshield audit --plugin aws_iam --file aws_iam_policy.json
+ward audit --plugin aws_iam --file aws_iam_policy.json
 ```

@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for NGINX Ingress annotations plugin
 import pytest
-from bastion_shield_engine.plugins.nginx_ingress import NginxIngressPolicyPlugin
+from ward_gatekeeper_engine.plugins.nginx_ingress import NginxIngressPolicyPlugin
 
 def test_nginx_ingress_properties():
     plugin = NginxIngressPolicyPlugin()

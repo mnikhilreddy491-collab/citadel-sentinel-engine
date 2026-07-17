@@ -1,6 +1,6 @@
 # Unit Tests for Auth0 Rules policy validation plugin
 import pytest
-from bastion_shield_engine.plugins.auth0_rules import Auth0RulesPolicyPlugin
+from ward_gatekeeper_engine.plugins.auth0_rules import Auth0RulesPolicyPlugin
 
 def test_auth0_rules_properties():
     plugin = Auth0RulesPolicyPlugin()

@@ -1,6 +1,6 @@
 # Unit Tests for Keycloak Client policy validation plugin
 import pytest
-from bastion_shield_engine.plugins.keycloak_client import KeycloakClientPolicyPlugin
+from ward_gatekeeper_engine.plugins.keycloak_client import KeycloakClientPolicyPlugin
 
 def test_keycloak_client_properties():
     plugin = KeycloakClientPolicyPlugin()

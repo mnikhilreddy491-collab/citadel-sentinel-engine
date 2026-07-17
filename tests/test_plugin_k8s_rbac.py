@@ -1,6 +1,6 @@
 # Comprehensive Unit Tests for Kubernetes RBAC policy validation plugin
 import pytest
-from bastion_shield_engine.plugins.k8s_rbac import K8sRbacPolicyPlugin
+from ward_gatekeeper_engine.plugins.k8s_rbac import K8sRbacPolicyPlugin
 
 def test_k8s_rbac_plugin_properties():
     plugin = K8sRbacPolicyPlugin()

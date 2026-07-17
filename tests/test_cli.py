@@ -3,7 +3,7 @@ import os
 import json
 import pytest
 from click.testing import CliRunner
-from bastion_shield_engine.cli import main
+from ward_gatekeeper_engine.cli import main
 
 def test_cli_help():
     runner = CliRunner()
@@ -107,7 +107,7 @@ def test_cli_visualize_dot(mock_policies_dir):
     runner = CliRunner()
     result = runner.invoke(main, ["-d", mock_policies_dir, "visualize", "leaf_service", "--dot"])
     assert result.exit_code == 0
-    assert "digraph BastionShieldGraph {" in result.output
+    assert "digraph WardGraph {" in result.output
     assert '"leaf_service" -> "middle_app";' in result.output
 
 def test_cli_missing_policies_directory():

@@ -5,13 +5,13 @@ import threading
 import json
 import os
 import pytest
-from bastion_shield_engine.core.exceptions import PolicyError, CycleError, ResolutionError
-from bastion_shield_engine.core.reconciler import PolicyReconciler
-from bastion_shield_engine.core.matcher import (
+from ward_gatekeeper_engine.core.exceptions import PolicyError, CycleError, ResolutionError
+from ward_gatekeeper_engine.core.reconciler import PolicyReconciler
+from ward_gatekeeper_engine.core.matcher import (
     split_pattern_by_dot, get_segment_info, match_pattern, compute_specificity
 )
-from bastion_shield_engine.core.template import Scope, parse_template, render_nodes
-from bastion_shield_engine.core.linearizer import get_mro
+from ward_gatekeeper_engine.core.template import Scope, parse_template, render_nodes
+from ward_gatekeeper_engine.core.linearizer import get_mro
 
 def random_string(length=8):
     """Helper to generate random alpha-numeric strings."""
